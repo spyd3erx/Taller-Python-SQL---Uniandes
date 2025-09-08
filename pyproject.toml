@@ -1,0 +1,14 @@
+[project]
+name = "tienda"
+version = "0.1.0"
+description = "Taller #2, curso desarrollo web python con DJANGO/FLASK"
+readme = "README.md"
+authors = [
+    { name = "Juan Delgado", email = "juanddelgadoguerra@gmail.com" },
+]
+requires-python = ">=3.13"
+dependencies = [
+    "mysql-connector-python>=9.4.0",
+    "python-decouple>=3.8",
+    "typer>=0.17.4",
+]
